@@ -1,0 +1,44 @@
+{
+  "photos": [
+    {
+      "file": "fasad_zdaniya_avtoservisa_s_vyveskoy_i_steklyannoy_vhodnoy_g.jpg",
+      "description": "Фасад здания автосервиса с вывеской и стеклянной входной группой."
+    },
+    {
+      "file": "stend_dlya_regulirovki_uglov_ustanovki_koles_technovector_7_.jpg",
+      "description": "Стенд для регулировки углов установки колес TechnoVector 7 в автосервисе."
+    },
+    {
+      "file": "oborudovanie_dlya_shinomontazha_v_avtoservise.jpg",
+      "description": "Оборудование для шиномонтажа в автосервисе"
+    },
+    {
+      "file": "kanistry_s_motornym_maslom_i_instrumenty_v_avtoservise.jpg",
+      "description": "Канистры с моторным маслом и инструменты в автосервисе."
+    },
+    {
+      "file": "krasnyy_sportivnyy_avtomobil_na_podemnike_v_avtoservise.jpg",
+      "description": "Красный спортивный автомобиль на подъемнике в автосервисе"
+    },
+    {
+      "file": "avtomobil_v_avtoservise_i_korobki_s_novymi_zapchastyami.jpg",
+      "description": "Автомобиль в автосервисе и коробки с новыми запчастями."
+    },
+    {
+      "file": "kollazh_s_fotografiyami_avtomobilnyh_radiatorov_i_detaley_v_.jpg",
+      "description": "Коллаж с фотографиями автомобильных радиаторов и деталей в мастерской."
+    },
+    {
+      "file": "belyy_vnedorozhnik_v_avtoservise_posle_provedeniya_rabot.jpg",
+      "description": "Белый внедорожник в автосервисе после проведения работ."
+    },
+    {
+      "file": "siniy_krossover_v_avtoservise_posle_obsluzhivaniya.jpg",
+      "description": "Синий кроссовер в автосервисе после обслуживания."
+    },
+    {
+      "file": "avtomobili_v_avtoservise_vo_vremya_remontnyh_rabot.jpg",
+      "description": "Автомобили в автосервисе во время ремонтных работ."
+    }
+  ]
+}
